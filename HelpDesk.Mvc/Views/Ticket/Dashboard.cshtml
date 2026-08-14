@@ -1,0 +1,32 @@
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<h1>Dashboard</h1>
+
+<div class="row mt-4">
+    <div class="col-md-4">
+        <div class="card text-white bg-primary mb-3">
+            <div class="card-header">Total Tickets</div>
+            <div class="card-body">
+                <h5 class="card-title">@ViewBag.TotalTickets</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-success mb-3">
+            <div class="card-header">Open Tickets</div>
+            <div class="card-body">
+                <h5 class="card-title">@ViewBag.OpenTickets</h5>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-secondary mb-3">
+            <div class="card-header">Closed Tickets</div>
+            <div class="card-body">
+                <h5 class="card-title">@ViewBag.ClosedTickets</h5>
+            </div>
+        </div>
+    </div>
+</div>
